@@ -1,0 +1,21 @@
+{
+  "name": "LIGA ESTRELA — Anime Foot Manager",
+  "short_name": "Liga Estrela",
+  "description": "Jogo de gerenciamento de futebol estilo Elifoot/Brasfoot com campo PlayStation 2.5D, regras completas, arbitragem e personagens anime.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060a12",
+  "theme_color": "#060a12",
+  "lang": "pt-BR",
+  "categories": ["games", "sports"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

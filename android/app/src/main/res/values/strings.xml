@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Liga Estrela</string>
+    <string name="title_activity_main">Liga Estrela</string>
+    <string name="package_name">com.ligaestrela.manager</string>
+    <string name="custom_url_scheme">com.ligaestrela.manager</string>
+</resources>
