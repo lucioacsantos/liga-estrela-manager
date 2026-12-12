@@ -218,9 +218,11 @@ export const MatchScreen: React.FC<MatchScreenProps> = ({ gameState, fixture, on
             {muted ? <VolumeX size={16} /> : <Volume2 size={16} />}
           </button>
 
-          <button className="btn-icon" onClick={toggleFullscreen} title="Tela Cheia (Android)">
-            {isFullscreen ? <Minimize2 size={16} /> : <Maximize2 size={16} />}
-          </button>
+          {!(window as unknown as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor?.isNativePlatform?.() && (
+            <button className="btn-icon" onClick={toggleFullscreen} title="Tela Cheia">
+              {isFullscreen ? <Minimize2 size={16} /> : <Maximize2 size={16} />}
+            </button>
+          )}
         </div>
       </header>
 

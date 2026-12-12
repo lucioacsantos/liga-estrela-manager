@@ -64,6 +64,11 @@ export function App() {
     return () => window.removeEventListener('beforeinstallprompt', onInstallPrompt);
   }, []);
 
+  // Always scroll smoothly back to top when switching tabs or entering/leaving a match
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+  }, [activeTab, activeMatchFixture, gameState === null]);
+
   const triggerAndroidInstall = async () => {
     if (!installPrompt) return;
     await installPrompt.prompt();
